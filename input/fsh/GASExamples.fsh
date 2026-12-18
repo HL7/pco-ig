@@ -13,7 +13,7 @@ Usage: #example
 * startDate = "2025-02-15"
 * target.dueDate = "2025-07-31"
 * addresses[0] = Reference(pcoWhatMattersRelationshipsExample) "What Matters: Family & Friends"
-* description.text = "I want to practice being present when interacting with family and friends in an uplifting way at least 3x monthly."
+* description.text = "I will practice being present when interacting with family and friends in an uplifting way at least 3x monthly."
 * extension[gas-scaling][0].extension[level].valueCoding = $LNC#LA34479-8 "Much better than expected"
 * extension[gas-scaling][0].extension[progressText].valueString = "I am practicing being present when interacting with family and friends in an uplifting way at least 5x monthly."
 * extension[gas-scaling][1].extension[level].valueCoding = $LNC#LA34480-6 "Better than expected"
@@ -39,7 +39,7 @@ Usage: #example
 * startDate = "2025-02-15"
 * target.dueDate = "2025-07-31"
 * addresses[0] = Reference(pcoWhatMattersRelationshipsExample) "What Matters: Family & Friends"
-* description.text = "I want to practice being present when interacting with family and friends in an uplifting way at least 3x monthly."
+* description.text = "I will practice being present when interacting with family and friends in an uplifting way at least 3x monthly."
 * target.measure = $LNC#107332-9 "Goal attainment scale GAS follow-up assessment - Reported"
 
 Instance: pcoBarrierAnxietyCodedValue
