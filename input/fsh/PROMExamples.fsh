@@ -6,6 +6,7 @@ Description: "Person-centered goal with a PROM outcome target for GAD-7 score."
 Usage: #example
 * lifecycleStatus = #active
 * achievementStatus = $GoalAchievement#in-progress
+* category[pco] = PCOConcepts#person-centered "Person-Centered"
 * category[goal-domain] = $SCTUS#1031541000124100 "Social and role functioning goal domain"
 * subject = Reference(pcoPatientJones)
 * expressedBy = Reference(pcoPractitionerAnderson)

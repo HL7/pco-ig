@@ -7,7 +7,8 @@ Usage: #example
 * status = #active
 * intent = #plan
 * subject = Reference(pcoPatientJones)
-* goal = Reference(pcoGoalSocialConnectionsWithGAS)
+* goal[0] = Reference(pcoGoalSocialConnectionsWithGAS)
+* goal[1] = Reference(pcoGoalAnxietyExample)
 * activity[0].reference = Reference(pcoMindfulnessSupportProgram)
 * period.start = "2025-02-15"
 * period.end = "2025-09-30"
